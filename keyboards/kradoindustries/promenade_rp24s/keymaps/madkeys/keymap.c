@@ -40,7 +40,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
      * |------+------+------+------+------+------+------+------+------+------+------+------+------+------|
      * |Shift |   Z  |   X  |   C  |   V  |   B  | PgUp | PgDn |   N  |   M  |   ,  |   .  |   /  |Shift |
      * |------+------+------+------+------+------+------+------+------+------+------+------+------+------|
-     * | Ctrl | Adj  | GUI  |Alt/Ent|Lower| Space|Space |Space |Raise | RAlt | Left | Down |  Up  |Right |
+     * | LCtl | Adj  | LGUI |Alt/Ent|Sp/Lo| Space|    Space /Raise    | RAlt | Enter| RGui | Adj  | RCtl |
      * `-------------------------------------------------------------------------------------------------'
      */
     [_BASE] = LAYOUT_promenade_grid_wrapper(
@@ -48,7 +48,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TAB,  MADROWQWERT,                                       KC_LBRC, KC_RBRC,  MADROWYUIOP,                                      MADDEL,
         MADCTL,  MADROWASDFG,                                       _______, _______,  MADROWHJKL, MADROWSEMICOL,                        MADQUOT,
         KC_LSFT, MADROWZXCVB,                                       KC_PGUP,  KC_PGDN, MADROWNMCDS,                                      KC_RSFT,
-        KC_LCTL, MO(_ADJUST), KC_LGUI, MADLALTENT, LT(_LOWER, KC_SPC), KC_SPC, LT(_RAISE, KC_SPC), LT(_RAISE, KC_SPC), LT(_RAISE, KC_SPC), KC_RALT, KC_ENT, KC_RGUI, MO(_ADJUST),KC_LCTL
+        KC_LCTL, MO(_ADJUST), KC_LGUI, MADLALTENT, LT(_LOWER, KC_SPC), KC_SPC, LT(_RAISE, KC_SPC), LT(_RAISE, KC_SPC), LT(_RAISE, KC_SPC), KC_RALT, KC_ENT, KC_RGUI, MO(_ADJUST),KC_RCTL
     ),
 
     /* Lower Layer - Function & Navigation
