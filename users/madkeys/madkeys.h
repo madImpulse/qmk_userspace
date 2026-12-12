@@ -10,7 +10,7 @@
 #define MADMANGO        RSFT(KC_F12)
 #define MADNVIDIA       LALT(KC_Z)
 #define MADNVSTATS      LALT(KC_R)
-#define MADNVSCREENSHOT LALT(KC_F1)
+#define MADSCREENSHOT   LALT(KC_F12) /* this is the nvidia overlay default screenshot key */
 
 /* other special keys commonly used, but not everywhere in "row" */
 #define MADCTL           LCTL_T(KC_ESC)
