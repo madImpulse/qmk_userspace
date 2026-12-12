@@ -96,7 +96,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       KC_TAB  , _______,KC_Q ,  KC_W   ,  KC_E  ,   KC_R ,         KC_LCTL,     KC_RCTL,          KC_Y ,  KC_U ,  KC_I ,   KC_O ,  KC_P , KC_DEL,
       KC_LSFT , KC_LSFT,KC_A ,  KC_S   ,  KC_D  ,   KC_F ,         KC_LALT,     KC_RALT,          KC_H ,  KC_J ,  KC_K ,   KC_L ,MADROWSEMICOL, KC_QUOT,
       KC_LCTL , KC_LCTL,KC_Z ,  KC_X   ,  KC_C  ,   KC_V , KC_5  , KC_G   ,     MS_BTN1, KC_RGUI, KC_N ,  KC_M ,KC_COMM, KC_DOT ,KC_SLSH, KC_RSFT,
-                                ADJUST ,    KC_T, KC_SPC, KC_SPC, KC_SPC ,      KC_SPC    , KC_SPC, KC_RALT, KC_ENT, KC_RCTL,
+                                ADJUST ,    NAV, KC_T, KC_SPC, KC_SPC ,      KC_SPC    , KC_SPC, KC_RALT, KC_ENT, KC_RCTL,
 
       KC_MPRV, KC_MNXT, KC_MPLY, KC_MSTP,    KC_MUTE,                            KC_MPRV, KC_MNXT, KC_MPLY, KC_MSTP,    KC_MUTE
     ),
@@ -182,13 +182,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * `----------------------------'      `------'                 `----------------------------'      '------'
  */
     [_NAV] = LAYOUT_elora_grid_wrapper(
-      _______, _______, _______, _______, _______, _______,          _______, _______,          _______, _______, _______, _______, _______, _______,
-      _______, _______, _______, _______, _______, _______,          _______, _______,          KC_PGUP, KC_HOME, KC_UP,   KC_END,  KC_VOLU, KC_DEL,
-      _______, KC_LGUI, KC_LALT, KC_LCTL, KC_LSFT, _______,          _______, _______,          KC_PGDN, KC_LEFT, KC_DOWN, KC_RGHT, KC_VOLD, KC_INS,
-      _______, _______, _______, _______, _______, _______, _______, KC_SCRL, _______, _______,KC_PAUSE, KC_MPRV, KC_MPLY, KC_MNXT, KC_MUTE, KC_PSCR,
-                                 _______, _______, _______, _______, _______, _______, _______, _______, _______, _______,
+      _______,    _______, _______, _______, _______, _______,          _______, _______,          _______, _______, _______, _______, _______, _______,
+      MADSTEAM,   _______, _______, _______, _______, _______,          _______, _______,          KC_PGUP, KC_HOME, KC_UP,   KC_END,  KC_VOLU, KC_DEL,
+      MADMANGO,   KC_LGUI, KC_LALT, KC_LCTL, KC_LSFT, _______,          _______, _______,          KC_PGDN, KC_LEFT, KC_DOWN, KC_RGHT, KC_VOLD, KC_INS,
+      MADNVIDIA,  _______, _______, _______, _______, _______, _______, KC_SCRL, _______, _______,KC_PAUSE, KC_MPRV, KC_MPLY, KC_MNXT, KC_MUTE, KC_PSCR,
+                            MADNVSCREENSHOT, _______, _______, _______, _______, _______, _______, _______, _______, _______,
 
-      _______, _______, _______, _______,          _______,                   _______, _______, _______, _______,          _______
+      _______,    _______, _______, _______,          _______,                   _______, _______, _______, _______,          _______
     ),
 
 /*
@@ -257,11 +257,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * ,-------------------------------------------.      ,------.  ,------.      ,-------------------------------------------.
  * |        |      |      |      |      |      |      |      |  |      |      |      |      |      |      |      |        |
  * |--------+------+------+------+------+------|      |------|  |------|      |------+------+------+------+------+--------|
- * |        |      |      |QWERTY|      |      |      |      |  |      |      |      |      |      |      |      |        |
+ * |        |      |      |QWERTY|      |      |      |      |  |      |      | TOG  |      |      |      |      |        |
  * |--------+------+------+------+------+------|      |------|  |------|      |------+------+------+------+------+--------|
- * |        |      |      | GameW|      |      |      |      |  |      |      | TOG  | SAI  | HUI  | VAI  | MOD  |        |
+ * |        |      |      | GameW|      |      |      |      |  |      |      | SPDU | SAI  | HUI  | VAI  | MOD  |        |
  * |--------+------+------+------+------+------+------+------|  |------|------+------+------+------+------+------+--------|
- * |        |      |      |      |      |      |      |      |  |      |      |      | SAD  | HUD  | VAD  | RMOD |        |
+ * |        |      |      |      |      |      |      |      |  |      |      | SPDD | SAD  | HUD  | VAD  | RMOD |        |
  * `----------------------+------+------+------+------+------|  |------+------+------+------+------+----------------------'
  *                        |      |      |      |      |      |  |      |      |      |      |      |
  *                        |      |      |      |      |      |  |      |      |      |      |      |
@@ -273,9 +273,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  */
     [_ADJUST] = LAYOUT_elora_grid_wrapper(
       XXXXXXX, _______, _______, _______, _______, _______,         _______, _______,          _______, _______, _______, _______,  _______, QK_BOOT,
-      QK_MAKE, _______, _______, QWERTY , _______, _______,         _______, _______,          _______, _______, _______, _______,  _______, _______,
-      QK_BOOT, _______, _______, GAMEW  , _______, _______,         _______, _______,          UG_TOGG, UG_SATU, UG_HUEU, UG_VALU,  UG_NEXT, _______,
-      _______, _______, _______, _______, _______, _______,_______, _______, _______, DT_UP  , _______, UG_SATD, UG_HUED, UG_VALD,  UG_PREV, _______,
+      QK_MAKE, _______, _______, QWERTY , _______, _______,         _______, _______,          UG_TOGG, _______, _______, _______,  _______, _______,
+      QK_BOOT, _______, _______, GAMEW  , _______, _______,         _______, _______,          UG_SPDU, UG_SATU, UG_HUEU, UG_VALU,  UG_NEXT, _______,
+      _______, _______, _______, _______, _______, _______,_______, _______, _______, DT_UP  , UG_SPDD, UG_SATD, UG_HUED, UG_VALD,  UG_PREV, _______,
                                  _______, _______, _______,_______, _______, DT_PRNT, DT_DOWN, _______, _______, _______,
 
       _______, _______, _______, _______,          _______,                   _______, _______, _______, _______,          _______
@@ -336,6 +336,33 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 //     ),
 
 };
+
+layer_state_t layer_state_set_user(layer_state_t state) {
+    switch (get_highest_layer(state | default_layer_state )) {
+    case _GWSAD:
+        rgb_matrix_set_speed_noeeprom(2);
+        rgb_matrix_sethsv_noeeprom(HSV_CHARTREUSE);
+        rgb_matrix_mode_noeeprom(RGB_MATRIX_JELLYBEAN_RAINDROPS);
+        break;
+    case _LOWER:
+        //rgb_matrix_sethsv_noeeprom(HSV_GREEN);
+        //rgb_matrix_mode_noeeprom(RGB_MATRIX_BAND_SAT);
+        rgb_matrix_set_speed_noeeprom(90);
+        rgb_matrix_mode_noeeprom(RGB_MATRIX_GRADIENT_UP_DOWN);
+        break;
+    case _RAISE:
+        rgb_matrix_set_speed_noeeprom(40);
+        rgb_matrix_mode_noeeprom(RGB_MATRIX_GRADIENT_UP_DOWN);
+        break;
+    case _ADJUST:
+        rgb_matrix_mode_noeeprom(RGB_MATRIX_RAINBOW_PINWHEELS);
+        break;
+    default: //  for any other layers, or the default layer
+        rgb_matrix_reload_from_eeprom();
+        break;
+    }
+  return state;
+}
 
 /* The default OLED and rotary encoder code can be found at the bottom of qmk_firmware/keyboards/splitkb/elora/rev1/rev1.c
  * These default settings can be overriden by your own settings in your keymap.c

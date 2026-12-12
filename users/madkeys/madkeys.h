@@ -5,6 +5,13 @@
 
 /* special keys used in all layouts */
 
+/* gaming overlay functions */
+#define MADSTEAM        LSFT(KC_TAB)
+#define MADMANGO        RSFT(KC_F12)
+#define MADNVIDIA       LALT(KC_Z)
+#define MADNVSTATS      LALT(KC_R)
+#define MADNVSCREENSHOT LALT(KC_F1)
+
 /* other special keys commonly used, but not everywhere in "row" */
 #define MADCTL           LCTL_T(KC_ESC)
 #define MADRSFT          RSFT_T(KC_SLSH)
