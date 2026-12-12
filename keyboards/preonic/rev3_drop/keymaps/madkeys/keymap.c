@@ -48,7 +48,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * |------+------+------+------+------+------|------+------+------+------+------+------|
  * | Shift|   MADROWZ                                                           | Shift|
  * |------+------+------+------+------+------+------+------+------+------+------+------|
- * | Ctrl | Adj  | GUI  |ENT/ALT|Lower |Space/Raise |ENT/ALT|Left | Down |  Up  | Right|
+ * | LCtl | Adj  | LGUI  |ENT/ALT|Lower |Space/Raise |RALT |Enter | RGUI | Adj  | RCtl |
  * `-----------------------------------------------------------------------------------'
  */
 [_QWERTY] = LAYOUT_preonic_grid_wrapper(
@@ -56,7 +56,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   KC_TAB,  MADROWQ,               MADDEL,
   MADCTL,  MADROWA,
   KC_LSFT, MADROWZ,               KC_RSFT,
-  KC_LCTL, MO(_ADJUST), KC_LGUI, MADLALTENT, LT(_LOWER, KC_SPC),  KC_SPC,  LT(_RAISE, KC_SPC), KC_RALT, KC_ENT, KC_RGUI, MO(_ADJUST), KC_LCTL
+  KC_LCTL, MO(_ADJUST), KC_LGUI, MADLALTENT, LT(_LOWER, KC_SPC),  KC_SPC,  LT(_RAISE, KC_SPC), KC_RALT, KC_ENT, KC_RGUI, MO(_ADJUST), KC_RCTL
 ),
 
 
@@ -106,13 +106,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * ,-----------------------------------------------------------------------------------.
  * |  F1  |  F2  |  F3  |  F4  |  F5  |  F6  |  F7  |  F8  |  F9  |  F10 |  F11 |  F12 |
  * |------+------+------+------+------+------+------+------+------+------+------+------|
- * |      | Reset| Debug|      |      |      |      |TermOf|TermOn|      |      |  Del |
+ * | Make |      | Debug|      |      |      |      |      |      |      |      |  Del |
  * |------+------+------+------+------+-------------+------+------+------+------+------|
  * |  BL  |      |Aud cy|Aud on|AudOff|AGnorm|AGswap|Qwerty|      |      |      |      |
  * |------+------+------+------+------+------|------+------+------+------+------+------|
  * |      |Voice-|Voice+|Mus on|MusOff|MidiOn|MidOff|      |      |      |      |      |
  * |------+------+------+------+------+------+------+------+------+------+------+------|
- * |      |      |      |      |      |             |      |      |      |      |      |
+ * |      |      |      |BLight|      |             |      |      |      |      |      |
  * `-----------------------------------------------------------------------------------'
  */
 [_ADJUST] = LAYOUT_preonic_grid(
